@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<instruments>
+  <instrument id="I001"><name>Guitar</name><category>Strings</category><level>Beginner</level><description>Learn chords, strumming and simple songs.</description></instrument>
+  <instrument id="I002"><name>Violin</name><category>Strings</category><level>Beginner</level><description>Explore bowing, posture and first notes.</description></instrument>
+  <instrument id="I003"><name>Piano</name><category>Keyboard</category><level>Beginner</level><description>Understand keys, scales and melodies.</description></instrument>
+  <instrument id="I004"><name>Electronic keyboard</name><category>Keyboard</category><level>Beginner</level><description>Try sounds, rhythms and basic chords.</description></instrument>
+  <instrument id="I005"><name>Drums</name><category>Percussion</category><level>Beginner</level><description>Build timing with simple beat patterns.</description></instrument>
+  <instrument id="I006"><name>Tabla</name><category>Percussion</category><level>Beginner</level><description>Discover taal, bols and hand technique.</description></instrument>
+  <instrument id="I007"><name>Flute</name><category>Wind</category><level>Beginner</level><description>Practise breath control and clear notes.</description></instrument>
+  <instrument id="I008"><name>Saxophone</name><category>Wind</category><level>Intermediate</level><description>Get started with embouchure and scales.</description></instrument>
+</instruments>
