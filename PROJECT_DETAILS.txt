@@ -1,0 +1,16 @@
+WEB TECHNOLOGY LAB PROJECT
+
+Project Title: Musical Instrument Learning Website
+Website Name: RaagRoom
+Student Name: Samarth Shah
+Enrolment No.: BTTC26O1115
+Programme: B.Tech in Computer Science and Technology
+Section: B | Year I | Semester I | Batch 2026-2027
+Subject: Web Technology Lab (34261107)
+
+Project purpose:
+To provide an organised beginner-friendly website for exploring musical instrument categories, learning levels, lessons and practice resources.
+
+Pages included: Home, Instruments, Lessons, Practice, About.
+
+Files included: HTML pages, external CSS, JavaScript, XML data file and README.
